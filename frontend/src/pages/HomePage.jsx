@@ -3,6 +3,7 @@ import axios from 'axios';
 import { useAuth } from '../context/AuthContext';
 import BannerSlider from '../components/BannerSlider';
 import CategoryNav from '../components/CategoryNav';
+import BrandNav from '../components/BrandNav';
 import ProductCarousel from '../components/ProductCarousel';
 import ProductGrid from '../components/ProductGrid';
 import Meta from '../components/Meta';
@@ -227,6 +228,8 @@ const HomePage = () => {
                     
 
                     <ProductCarousel title="Top Offers" products={Array.isArray(topOffers) ? topOffers : []} viewAllLink="/products/offers" />
+
+                    <BrandNav />
 
                     {productsByCategory.map(category => (
                         <ProductCarousel

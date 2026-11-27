@@ -51,6 +51,10 @@ const Footer = () => {
           <h4>Get to Know Us</h4>
           <Link to="/about" onClick={scrollToTop}>About Us</Link>
           <Link to="/contact" onClick={scrollToTop}>Contact Us</Link>
+          <Link to="/blog" onClick={scrollToTop}>Blogs</Link>
+          <Link to="/service-areas" onClick={scrollToTop}>Service Areas</Link>
+          <Link to="/b--g" onClick={scrollToTop}>------</Link>
+
         </div>
 
         {/* 3rd Column: Customer Support */}
@@ -58,17 +62,21 @@ const Footer = () => {
           <h4>Customer Support</h4>
           <Link to="/faq" onClick={scrollToTop}>FAQs</Link>
           <Link to="/help" onClick={scrollToTop}>Help Centre</Link>
+          <Link to="/privacy" onClick={scrollToTop}>Privacy Policy</Link>
+          <Link to="/cookie-policy" onClick={scrollToTop}>Cookie Policy</Link>
+          <Link to="/terms" onClick={scrollToTop}>Terms & Conditions</Link>
           <Link to="/return-policy" onClick={scrollToTop}>Return & Refund Policy</Link>
           <Link to="/cancellation-policy" onClick={scrollToTop}>Order Cancellation Policy</Link>
+          <Link to="/about#fssai" onClick={scrollToTop}>FSSAI Food Safety</Link>
         </div>
 
         {/* 4th Column: Legal Links */}
         <div className="footer-section">
-          <h4>Legal Links</h4>
-          <Link to="/terms" onClick={scrollToTop}>Terms & Conditions</Link>
-          <Link to="/privacy" onClick={scrollToTop}>Privacy Policy</Link>
-          <Link to="/cookie-policy" onClick={scrollToTop}>Cookie Policy</Link>
-          <Link to="/about#fssai" onClick={scrollToTop}>FSSAI Food Safety</Link>
+          <h4>Shop by</h4>
+          <Link to="/products/offers" on={scrollToTop}>Offers</Link>
+          <Link to="/brands" onClick={scrollToTop}>Brands</Link>
+          <Link to="/all-categories" onClick={scrollToTop}>Categories</Link>
+
         </div>
 
         {/* 5th Column: Contact Details */}
