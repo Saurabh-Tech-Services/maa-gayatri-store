@@ -49,6 +49,10 @@ import DryFruitsTribeniganj from './pages/seo/DryFruitsTribeniganj';
 import VegetablesTribeniganj from './pages/seo/VegetablesTribeniganj';
 import ServiceAreas from './pages/seo/ServiceAreas';
 
+// Blog Pages
+import BlogListPage from './pages/blog/BlogListPage';
+import BlogPostPage from './pages/blog/BlogPostPage';
+
 // Layouts and Route Protection
 import RootLayout from './layouts/RootLayout';
 import AdminLayout from './layouts/AdminLayout';
@@ -108,6 +112,10 @@ function App() {
           <Route path="/dry-fruits-tribeniganj" element={<DryFruitsTribeniganj />} />
           <Route path="/vegetables-tribeniganj" element={<VegetablesTribeniganj />} />
           <Route path="/service-areas" element={<ServiceAreas />} />
+
+          {/* Blog */}
+          <Route path="/blog" element={<BlogListPage />} />
+          <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/cookie-policy" element={<CookiePolicyPage />} />
           <Route path="/payment/success" element={<PaymentSuccessPage />} />
           <Route path="/payment/failure" element={<PaymentFailurePage />} />

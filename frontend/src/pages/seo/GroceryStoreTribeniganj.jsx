@@ -231,6 +231,53 @@ const GroceryStoreTribeniganj = () => (
                 </div>
             </section>
 
+            {/* Nearby Areas We Serve */}
+            <section className="seo-section">
+                <div className="seo-section-inner">
+                    <h2 className="seo-section-title">Nearby Areas We Serve</h2>
+                    <p className="seo-section-subtitle">
+                        Customers from across Tribeniganj and surrounding localities visit Maa Gayatri General Store for groceries, dry fruits, pooja items and daily essentials.
+                    </p>
+                    <div className="seo-cards-grid">
+                        <div className="seo-card">
+                            <h3>📍 High School Road</h3>
+                            <p>Our store is right here on NH 376, High School Road. Walk in anytime between 8 AM and 10 PM.</p>
+                        </div>
+                        <div className="seo-card">
+                            <h3>📍 Daparkha</h3>
+                            <p>Just 1-2 km away. An easy walk or short auto ride along NH 376 brings you to our doorstep.</p>
+                        </div>
+                        <div className="seo-card">
+                            <h3>📍 Medhiya</h3>
+                            <p>2-3 km from our store. Regular customers come for branded groceries, spices and household items.</p>
+                        </div>
+                        <div className="seo-card">
+                            <h3>📍 Purani Bank Chowk</h3>
+                            <p>About 1 km away. A short walk or quick auto ride from the chowk.</p>
+                        </div>
+                        <div className="seo-card">
+                            <h3>📍 Bus Stand Area</h3>
+                            <p>Very close to our store on NH 376. Stop by before or after your journey.</p>
+                        </div>
+                        <div className="seo-card">
+                            <h3>📍 Partapur</h3>
+                            <p>2-3 km away. Families visit for quality branded products and dry fruits.</p>
+                        </div>
+                        <div className="seo-card">
+                            <h3>📍 Patarghatti</h3>
+                            <p>2-4 km from our store. Customers prefer our genuine branded products at honest prices.</p>
+                        </div>
+                        <div className="seo-card">
+                            <h3>📍 Laharniya</h3>
+                            <p>3-5 km away. Residents visit for FMCG goods, staples and dry fruits not easily found nearby.</p>
+                        </div>
+                    </div>
+                    <p style={{ marginTop: '1.5rem', textAlign: 'center' }}>
+                        <Link to="/service-areas" style={{ color: '#2e86c1', fontWeight: 600, textDecoration: 'none' }}>View all service areas and directions →</Link>
+                    </p>
+                </div>
+            </section>
+
             {/* FAQ */}
             <section className="seo-section">
                 <div className="seo-section-inner">
@@ -260,4 +307,3 @@ const GroceryStoreTribeniganj = () => (
 );
 
 export default GroceryStoreTribeniganj;
-

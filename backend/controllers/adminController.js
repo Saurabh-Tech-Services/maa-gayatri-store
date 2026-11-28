@@ -5,6 +5,7 @@ const User = require('../models/userModel');
 const Banner = require('../models/bannerModel');
 const SubCategory = require('../models/subCategoryModel');
 const Contact = require('../models/contactModel');
+const Brand = require('../models/brandModel');
 const asyncHandler = require('express-async-handler');
 
 // @desc    Get dashboard counts for sidebar
@@ -18,6 +19,7 @@ const getDashboardCounts = asyncHandler(async (req, res) => {
     const userCount = await User.countDocuments({ role: 'User' });
     const bannerCount = await Banner.countDocuments({});
     const contactCount = await Contact.countDocuments({ status: { $ne: 'Resolved' } });
+    const brandCount = await Brand.countDocuments({});
 
     res.json({
         products: productCount,
@@ -26,7 +28,8 @@ const getDashboardCounts = asyncHandler(async (req, res) => {
         orders: orderCount,
         users: userCount,
         banners: bannerCount,
-        contactMessages: contactCount
+        contactMessages: contactCount,
+        brands: brandCount
     });
 });
 
