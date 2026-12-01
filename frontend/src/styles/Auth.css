@@ -12,7 +12,7 @@
     background: #fff;
     border: 1px solid #ddd;
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .auth-form h1 {
@@ -84,7 +84,7 @@
 .auth-header {
     padding: 1rem 2rem;
     background-color: var(--light-color);
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .auth-header-logo {
@@ -92,13 +92,4 @@
     font-size: 1.5rem;
     font-weight: bold;
     text-decoration: none;
-}
-
-.admin-login-page {
-    background-color: #f4f6f9;
-    min-height: 100vh;
-}
-
-.admin-login-page .auth-container {
-    padding-top: 4rem;
 }

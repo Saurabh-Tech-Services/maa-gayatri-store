@@ -70,12 +70,12 @@ const HomePage = () => {
 
                 const rawCategories = await fetchWithCache('/api/categories', 'categories', 86400000);
                 const categoriesData = Array.isArray(rawCategories) ? rawCategories : [];
-                
+
                 const categoryProductPromises = categoriesData.map(cat =>
                     fetchWithCache(`/api/products/category/${cat._id}`, `category_${cat._id}`, 14400000)
                 );
                 const categoryProducts = await Promise.all(categoryProductPromises);
-                
+
                 const productsByCat = categoriesData.map((cat, index) => ({
                     ...cat,
                     products: Array.isArray(categoryProducts[index]) ? categoryProducts[index] : [],
@@ -87,7 +87,7 @@ const HomePage = () => {
                     const sessionId = sessionStorage.getItem('sessionId');
                     const token = userInfo?.token;
                     const config = token ? { headers: { Authorization: `Bearer ${token}` } } : {};
-                    
+
                     const { data: personalizedData } = await axios.get(
                         `/api/recommendations/personalized?sessionId=${sessionId}&limit=10&context=homepage`,
                         config
@@ -181,17 +181,17 @@ const HomePage = () => {
                 <div className="container">
                     {/* Personalized Section - Always show */}
                     {personalizedRecs.length > 0 && (
-                        <ProductCarousel 
-                            title={userInfo ? "Recommended For You" : "Popular Right Now"} 
-                            products={personalizedRecs} 
+                        <ProductCarousel
+                            title={userInfo ? "Recommended For You" : "Popular Right Now"}
+                            products={personalizedRecs}
                         />
                     )}
 
                     {/* Trending Products */}
                     {trendingProducts.length > 0 && (
-                        <ProductCarousel 
-                            title="Trending Now" 
-                            products={trendingProducts} 
+                        <ProductCarousel
+                            title="Trending Now"
+                            products={trendingProducts}
                         />
                     )}
 
@@ -203,12 +203,12 @@ const HomePage = () => {
                         </div>
                     )}
 
-                    
+
                     {/* Deals of the Day Carousel - Only show if exists */}
                     {dealsOfTheDay && dealsOfTheDay.products && dealsOfTheDay.products.length > 0 && (
-                        <ProductCarousel 
-                            title={dealsOfTheDay.title} 
-                            products={dealsOfTheDay.products} 
+                        <ProductCarousel
+                            title={dealsOfTheDay.title}
+                            products={dealsOfTheDay.products}
                             viewAllLink="/products/offers#deals-of-day"
                         />
                     )}
@@ -216,16 +216,16 @@ const HomePage = () => {
                     {/* Custom Offers Carousels - Only show if they exist */}
                     {customOffers && customOffers.length > 0 && customOffers.map(offer => (
                         offer.products && offer.products.length > 0 && (
-                            <ProductCarousel 
-                                key={offer._id} 
-                                title={offer.title} 
-                                products={offer.products} 
+                            <ProductCarousel
+                                key={offer._id}
+                                title={offer.title}
+                                products={offer.products}
                                 viewAllLink={`/products/offers#offer-${offer._id}`}
                             />
                         )
                     ))}
 
-                    
+
 
                     <ProductCarousel title="Top Offers" products={Array.isArray(topOffers) ? topOffers : []} viewAllLink="/products/offers" />
 

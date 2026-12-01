@@ -25,7 +25,7 @@ const LoginPage = () => {
       else if (userAgent.indexOf("Edge") > -1) return "Edge";
       else return "Unknown Browser";
     })();
-    
+
     const osInfo = (() => {
       if (userAgent.indexOf("Win") > -1) return "Windows";
       else if (userAgent.indexOf("Mac") > -1) return "MacOS";
@@ -34,7 +34,7 @@ const LoginPage = () => {
       else if (userAgent.indexOf("iOS") > -1 || userAgent.indexOf("iPhone") > -1 || userAgent.indexOf("iPad") > -1) return "iOS";
       else return "Unknown OS";
     })();
-    
+
     return {
       deviceName: navigator.platform || "Unknown Device",
       browser: browserInfo,
@@ -49,14 +49,14 @@ const LoginPage = () => {
 
     const productToAdd = localStorage.getItem('productToAdd');
     if (productToAdd) {
-        try {
-            const config = { headers: { Authorization: `Bearer ${userData.token}` } };
-            await axios.post('/api/cart', { productId: productToAdd }, config);
-            toast.success(`Item added to cart!`);
-            localStorage.removeItem('productToAdd');
-        } catch (error) {
-            toast.error('Could not add item to cart after login.');
-        }
+      try {
+        const config = { headers: { Authorization: `Bearer ${userData.token}` } };
+        await axios.post('/api/cart', { productId: productToAdd }, config);
+        toast.success(`Item added to cart!`);
+        localStorage.removeItem('productToAdd');
+      } catch (error) {
+        toast.error('Could not add item to cart after login.');
+      }
     }
     navigate('/');
   };
@@ -65,8 +65,8 @@ const LoginPage = () => {
     e.preventDefault();
     try {
       const deviceInfo = getDeviceInfo();
-      const { data } = await axios.post('/api/auth/login', { 
-        email: email.toLowerCase(), 
+      const { data } = await axios.post('/api/auth/login', {
+        email: email.toLowerCase(),
         password,
         deviceInfo
       });
@@ -79,7 +79,7 @@ const LoginPage = () => {
   const googleSuccess = async (res) => {
     try {
       const deviceInfo = getDeviceInfo();
-      const { data } = await axios.post('/api/auth/google', { 
+      const { data } = await axios.post('/api/auth/google', {
         token: res.credential,
         deviceInfo
       });
@@ -125,7 +125,7 @@ const LoginPage = () => {
               New Customer? <Link to="/signup">Register</Link>
             </p>
             <p>
-              <Link to="/admin/login">Login as Admin</Link>
+              <Link to="/admin/dashboard">Login as Admin</Link>
             </p>
           </div>
         </form>
