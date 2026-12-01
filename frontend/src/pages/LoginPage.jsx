@@ -125,7 +125,7 @@ const LoginPage = () => {
               New Customer? <Link to="/signup">Register</Link>
             </p>
             <p>
-              <Link to="/admin/dashboard">Login as Admin</Link>
+              <Link to="/admin/dashboard" target="_blank">Login as Admin</Link>
             </p>
           </div>
         </form>
