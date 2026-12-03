@@ -91,6 +91,16 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://maa-gayatri-store.vercel.app/help</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://maa-gayatri-store.vercel.app/fssai</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://maa-gayatri-store.vercel.app/terms</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

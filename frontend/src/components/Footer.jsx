@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -8,7 +7,10 @@ import {
   FaClock,
   FaEnvelope,
   FaMapMarkerAlt,
-  FaShieldAlt
+  FaShieldAlt,
+  FaAngleRight,
+  FaGlobe,
+  FaHeart
 } from 'react-icons/fa';
 import { SiGooglemaps } from 'react-icons/si';
 import './Footer.css';
@@ -47,36 +49,82 @@ const Footer = () => {
         </div>
 
         {/* 2nd Column: Get to Know Us */}
-        <div className="footer-section">
+        <div className="footer-section footer-links-section">
           <h4>Get to Know Us</h4>
-          <Link to="/about" onClick={scrollToTop}>About Us</Link>
-          <Link to="/contact" onClick={scrollToTop}>Contact Us</Link>
-          <Link to="/blog" onClick={scrollToTop}>Blogs</Link>
-          <Link to="/service-areas" onClick={scrollToTop}>Service Areas</Link>
-          <Link to="/b--g" onClick={scrollToTop}>------</Link>
-
+          <Link to="/about" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>About Us</span>
+          </Link>
+          <Link to="/contact" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Contact Us</span>
+          </Link>
+          <Link to="/blog" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Blogs</span>
+          </Link>
+          <Link to="/service-areas" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Service Areas</span>
+          </Link>
+          <Link to="/b--g" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>------</span>
+          </Link>
         </div>
 
         {/* 3rd Column: Customer Support */}
-        <div className="footer-section">
+        <div className="footer-section footer-links-section">
           <h4>Customer Support</h4>
-          <Link to="/faq" onClick={scrollToTop}>FAQs</Link>
-          <Link to="/help" onClick={scrollToTop}>Help Centre</Link>
-          <Link to="/privacy" onClick={scrollToTop}>Privacy Policy</Link>
-          <Link to="/cookie-policy" onClick={scrollToTop}>Cookie Policy</Link>
-          <Link to="/terms" onClick={scrollToTop}>Terms & Conditions</Link>
-          <Link to="/return-policy" onClick={scrollToTop}>Return & Refund Policy</Link>
-          <Link to="/cancellation-policy" onClick={scrollToTop}>Order Cancellation Policy</Link>
-          <Link to="/about#fssai" onClick={scrollToTop}>FSSAI Food Safety</Link>
+          <Link to="/faq" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>FAQs</span>
+          </Link>
+          <Link to="/help" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Help Centre</span>
+          </Link>
+          <Link to="/privacy" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Privacy Policy</span>
+          </Link>
+          <Link to="/cookie-policy" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Cookie Policy</span>
+          </Link>
+          <Link to="/terms" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Terms &amp; Conditions</span>
+          </Link>
+          <Link to="/return-policy" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Return &amp; Refund Policy</span>
+          </Link>
+          <Link to="/cancellation-policy" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Order Cancellation Policy</span>
+          </Link>
+          <Link to="/fssai" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>FSSAI Food Safety</span>
+          </Link>
         </div>
 
-        {/* 4th Column: Legal Links */}
-        <div className="footer-section">
+        {/* 4th Column: Shop by */}
+        <div className="footer-section footer-links-section">
           <h4>Shop by</h4>
-          <Link to="/products/offers" on={scrollToTop}>Offers</Link>
-          <Link to="/brands" onClick={scrollToTop}>Brands</Link>
-          <Link to="/all-categories" onClick={scrollToTop}>Categories</Link>
-
+          <Link to="/products/offers" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Offers</span>
+          </Link>
+          <Link to="/brands" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Brands</span>
+          </Link>
+          <Link to="/all-categories" onClick={scrollToTop} className="footer-nav-link">
+            <FaAngleRight className="footer-link-arrow" aria-hidden="true" />
+            <span>Categories</span>
+          </Link>
         </div>
 
         {/* 5th Column: Contact Details */}
@@ -85,13 +133,16 @@ const Footer = () => {
 
           <p className="contact-item">
             <FaMapMarkerAlt className="contact-icon" />
-            <span>NH 376, Triveniganj, Supaul, Bihar, 852139</span>
+            <span>NH 376, High School Road, Triveniganj, Supaul, Bihar, 852139</span>
           </p>
 
           <p className="contact-item">
             <FaPhoneAlt className="contact-icon" />
             <a href="tel:9006741663" className="contact-link">
               9006741663
+            </a>
+            <a href="tel:9006741663" className="contact-link">
+              6207995167
             </a>
           </p>
 
@@ -143,10 +194,33 @@ const Footer = () => {
 
       {/* Footer Bottom */}
       <div className="footer-bottom">
-        <p className="footer-copyright">
-          © {new Date().getFullYear()} Maa Gayatri General Store.
-          All Rights Reserved.
-        </p>
+        <div className="footer-copyright">
+          <p>
+            &copy; {new Date().getFullYear()}{' '}
+            <Link to="/" onClick={scrollToTop} className="footer-bottom-link">
+              Maa Gayatri General Store
+            </Link>
+            . All Rights Reserved.
+          </p>
+          <p className="footer-made-with">
+            Made with <FaHeart className="footer-heart-icon" aria-label="love" /> for{' '}
+            <Link to="/service-areas" onClick={scrollToTop} className="footer-bottom-link">
+              Triveniganj
+            </Link>
+          </p>
+        </div>
+
+        <div className="footer-locale-options">
+          <div className="footer-locale-pill">
+            <FaGlobe className="locale-icon" aria-hidden="true" />
+            <span className="locale-label">Country:</span>
+            <strong>India</strong>
+          </div>
+          <div className="footer-locale-pill">
+            <span className="locale-label">LN:</span>
+            <strong>English</strong>
+          </div>
+        </div>
 
         <div className="footer-payment-icons">
           <img src="/footer/visa.png" alt="Visa" title="Visa" />

@@ -30,6 +30,8 @@ import axios from 'axios';
 import NotFound from './pages/NotFound';
 import PaymentSuccessPage from './pages/PaymentSuccessPage';
 import PaymentFailurePage from './pages/PaymentFailurePage';
+import HelpPage from './pages/HelpPage';
+import FssaiPage from './pages/FssaiPage';
 
 // Set axios base URL from env variable (works for both dev and prod)
 axios.defaults.baseURL = import.meta.env.VITE_API_BASE_URL || '/';
@@ -95,6 +97,8 @@ function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/faq" element={<FAQPage />} />
+          <Route path="/help" element={<HelpPage />} />
+          <Route path="/fssai" element={<FssaiPage />} />
           <Route path="/terms" element={<TermsPage />} />
           <Route path="/privacy" element={<PrivacyPolicyPage />} />
           <Route path="/return-policy" element={<ReturnPolicyPage />} />

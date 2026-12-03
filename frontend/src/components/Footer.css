@@ -50,6 +50,32 @@
     text-decoration: none;
 }
 
+/* Nav Links with Arrow */
+.footer-links-section .footer-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 0.55rem;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-link-arrow {
+    font-size: 0.78rem;
+    color: #6c757d;
+    flex-shrink: 0;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.footer-links-section .footer-nav-link:hover {
+    color: #1a5276;
+    transform: translateX(3px);
+}
+
+.footer-links-section .footer-nav-link:hover .footer-link-arrow {
+    color: #1a5276;
+    transform: translateX(2px);
+}
+
 /* First Column */
 .footer-brand-section {
     display: flex;
@@ -190,23 +216,90 @@
     object-fit: contain;
 }
 
+/* Locale Options */
+.footer-locale-options {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.footer-locale-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.75rem;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    color: #495057;
+}
+
+.footer-locale-pill .locale-icon {
+    color: #1a5276;
+    font-size: 0.85rem;
+}
+
+.footer-locale-pill .locale-label {
+    color: #6c757d;
+}
+
+.footer-locale-pill strong {
+    color: #212529;
+    font-weight: 600;
+}
+
 /* Footer Bottom */
 .footer-bottom {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 1.5rem;
-    margin-top: 2rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
     border-top: 1px solid #dee2e6;
     color: #6c757d;
     font-size: 0.9rem;
-    padding: 5px 0;
+    padding: 0.5rem 0 1rem;
 }
 
 .footer-copyright {
     margin: 0;
     text-align: left;
-    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.footer-copyright p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.footer-bottom-link {
+    color: #212529;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-bottom-link:hover {
+    color: #1a5276;
+    text-decoration: underline;
+}
+
+.footer-made-with {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.85rem;
+}
+
+.footer-heart-icon {
+    color: #e03131;
+    font-size: 0.85rem;
+    vertical-align: middle;
 }
 
 .footer-payment-icons {
@@ -215,7 +308,6 @@
     justify-content: flex-end;
     flex-wrap: wrap;
     gap: 12px;
-    margin-left: auto;
 }
 
 .footer-payment-icons img {
@@ -265,13 +357,13 @@
     .footer-bottom {
         flex-direction: column;
         align-items: flex-start;
-        gap: 0.3rem;
+        gap: 0.75rem;
     }
 
     .footer-copyright {
         text-align: left;
         width: 100%;
-        font-size: 0.75rem;
+        font-size: 0.8rem;
     }
 
     .footer-payment-icons {
