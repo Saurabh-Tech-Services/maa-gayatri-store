@@ -140,8 +140,8 @@ const Footer = () => {
             <FaPhoneAlt className="contact-icon" />
             <a href="tel:9006741663" className="contact-link">
               9006741663
-            </a>
-            <a href="tel:9006741663" className="contact-link">
+            </a> /
+            <a href="tel:6207995167" className="contact-link">
               6207995167
             </a>
           </p>
