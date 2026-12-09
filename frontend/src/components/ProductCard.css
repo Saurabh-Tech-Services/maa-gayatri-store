@@ -45,9 +45,14 @@
 .product-title {
     font-size: 1rem;
     font-weight: 600;
-    white-space: nowrap;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    white-space: normal;
     overflow: hidden;
     text-overflow: ellipsis;
+    line-height: 1.35;
     margin-bottom: 0.5rem;
 }
 
@@ -136,38 +141,57 @@
 
 @media (max-width: 768px) {
     .product-card {
-        min-width: 160px;
-        max-width: 180px;
+        min-width: 140px;
+        max-width: 165px;
     }
 
     .section-header .view-all-btn {
-        padding: 0.3rem 0.6rem;
-        font-size: 0.8rem;
+        padding: 0.35rem 0.65rem;
+        font-size: 0.78rem;
         white-space: nowrap;
     }
 
     .product-info {
-        padding: 0.75rem;
+        padding: 0.65rem;
     }
 
     .product-title {
-        font-size: 0.9rem;
+        font-size: 0.85rem;
+        line-height: 1.3;
+        margin-bottom: 0.35rem;
     }
 
     .product-description {
-        font-size: 0.8rem;
+        font-size: 0.78rem;
+        margin-bottom: 0.35rem;
     }
 
     .product-price {
-        font-size: 1rem;
+        font-size: 0.92rem;
+        gap: 0.35rem;
+    }
+
+    .product-price .mrp,
+    .product-price .discount {
+        font-size: 0.78rem;
+        margin-left: 0;
     }
 
     .product-actions {
         margin-top: 0.5rem;
+        gap: 0.35rem;
     }
 
     .product-actions .action-btn {
-        padding: 0.4rem;
-        font-size: 0.8rem;
+        padding: 0.35rem 0.4rem;
+        font-size: 0.78rem;
+        gap: 0.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-card {
+        min-width: 132px;
+        max-width: 152px;
     }
 }

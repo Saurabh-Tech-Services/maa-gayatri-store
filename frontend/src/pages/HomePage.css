@@ -45,11 +45,15 @@
 
 /* Styles to make product cards smaller within the recommendation grid */
 .recommendation-grid .product-card {
-    min-width: 150px;
+    min-width: 0;
+    max-width: 100%;
+    width: 100%;
 }
 
 .recommendation-grid .product-image-container {
-    height: 120px;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
 }
 
 .recommendation-grid .product-info {
@@ -85,6 +89,18 @@
     }
 
     .recommendation-grid {
-        padding: 1rem;
+        padding: 0.75rem;
+    }
+
+    .recommendation-grid .product-grid {
+        gap: 0.65rem;
+    }
+
+    .recommendation-grid .product-info {
+        padding: 0.6rem;
+    }
+
+    .recommendation-grid .product-title {
+        font-size: 0.84rem;
     }
 }

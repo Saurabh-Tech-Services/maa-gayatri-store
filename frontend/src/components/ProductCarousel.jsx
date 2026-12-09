@@ -19,14 +19,20 @@ const ProductCarousel = ({ title, products, viewAllLink }) => {
             </div>
             <Swiper
                 modules={[Navigation, Mousewheel, FreeMode]}
-                spaceBetween={16}
-                slidesPerView={'auto'}
+                spaceBetween={10}
+                slidesPerView={2}
+                breakpoints={{
+                    769: {
+                        slidesPerView: 'auto',
+                        spaceBetween: 16,
+                    },
+                }}
                 navigation
                 freeMode={true}
                 mousewheel={{ forceToAxis: true }}
             >
                 {products.map(product => (
-                    <SwiperSlide key={product._id} style={{ width: 'auto' }}>
+                    <SwiperSlide key={product._id}>
                         <ProductCard product={product} />
                     </SwiperSlide>
                 ))}
